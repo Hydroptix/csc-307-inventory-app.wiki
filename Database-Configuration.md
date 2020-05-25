@@ -11,6 +11,6 @@ db = client.test
 
 ## Database layout
 * Database: `inventoryapp`
-    * Collection: `Users`
-    * Collection: `Inventories`
-    * Collection: `Items`
+    * Collection: `users`
+    * Collection: `inventories`
+    * Collection: `items`
